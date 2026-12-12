@@ -7,7 +7,8 @@
     "start": "astro dev",
     "build": "astro check && astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "test": "vitest run"
   },
   "dependencies": {
     "@astrojs/check": "^0.9.4",
@@ -26,6 +27,7 @@
     "typescript": "^5.6.2"
   },
   "devDependencies": {
-    "@iconify-json/mdi": "^1.2.0"
+    "@iconify-json/mdi": "^1.2.0",
+    "vitest": "^2.1.9"
   }
 }
